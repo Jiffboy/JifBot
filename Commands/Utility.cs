@@ -500,7 +500,7 @@ namespace JifBot.Commands
             DateTime dt;
             if (DateTime.TryParseExact(date, "M/d", CultureInfo.InvariantCulture, DateTimeStyles.None, out dt))
             {
-                var day = days[(dt.Day % 8) - 1];
+                var day = days[(dt.Day - 1) % 8];
                 var month = months[dt.Month - 1];
                 await RespondAsync($"{day}, {month}");
             }
