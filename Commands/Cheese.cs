@@ -16,14 +16,16 @@ namespace JifBot.Commands
         {
             { 0, "Gouda Gardens" },
             { 1, "Mount Cheddarest" },
-            { 2, "Fondue Factory" }
+            { 2, "Fondue Factory" },
+            { 3, "The Brie Rooms" }
         };
 
         private Dictionary<int, string> mapIcon = new Dictionary<int, string>
         {
             { 0, "https://media.discordapp.net/attachments/1409756152127950929/1574152724600066150/map-0.png?ex=6b049b77&is=6b0349f7&hm=4a6524ad8c05cbb64e20ab17047893fd66e92f2c6bd513809ef63082cf2e2da7&format=webp&quality=lossless&width=384&height=384" },
             { 1, "https://media.discordapp.net/attachments/1409756152127950929/1574152724906516751/map-1.png?ex=6b049b77&is=6b0349f7&hm=7e312def559fd6101fed10e5cba3163b6b9b90d3f3b00b91c1af6418cfeaf490&format=webp&quality=lossless&width=384&height=384" },
-            { 2, "https://media.discordapp.net/attachments/1409756152127950929/1574152724260331572/map-2.png?ex=6b049b77&is=6b0349f7&hm=7b0bcfedb0d905459c5d5a208cc1329ec4df01c67f1b91d7767aff69ba2d7ec4&format=webp&quality=lossless&width=384&height=384" }
+            { 2, "https://media.discordapp.net/attachments/1409756152127950929/1574152724260331572/map-2.png?ex=6b049b77&is=6b0349f7&hm=7b0bcfedb0d905459c5d5a208cc1329ec4df01c67f1b91d7767aff69ba2d7ec4&format=webp&quality=lossless&width=384&height=384" },
+            { 3, "https://cdn.discordapp.com/attachments/782655615557697536/1581072163140534554/map-3.png?ex=6b1dc7b2&is=6b1c7632&hm=7f9e3027b04ab4aae805a0b7dea3a0738917fa57c10bc67c86d087365729e6e6" }
         };
 
         private Dictionary<int, string> charMap = new Dictionary<int, string>
@@ -72,6 +74,7 @@ namespace JifBot.Commands
             [Choice("Gouda Garden", 0)]
             [Choice("Mount Cheddarest", 1)]
             [Choice("Fondue Foundry", 2)]
+            [Choice("The Brie Rooms", 3)]
             [Summary("map", "The map to retrieve scores for. Fetches all maps if left blank.")] int map = -1)
         {
             var db = new BotBaseContext();
